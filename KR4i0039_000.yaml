@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4i0039/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部九
+  hash: sha256:2915ca2c42004a91a126dfeea4ee146e90e0888298fa16b14df859e534a1c6b4
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4i0039_WYG_000-1a, image: WYG1481/WYG1481-0485a.png}
+body:
+  text: 荆溪林下偶談詩文評類提要臣等謹案荆溪林下偶談四卷不著撰人名氏以所載文字好罵一條知其姓吳書中推重葉適不一而足姚士粦跋謂以水心集考之惟有即事兼謝吳民表宣義詩六首及答吳明輔一書不知即其人否案元無名氏南溪詩話引此書一條稱為吳子良荆溪林下偶談又陳櫟勤有堂隨録曰陳筠窗名耆卿字夀老吳荆溪名子良字明輔二人皆宗水心為文然則此書確為子良作矣子良臨海人寶慶二年進士官至湖南運使太府少卿别著有荆溪集今已佚惟陳景沂全芳備祖前集載其葵花一絶句此書皆其論詩評文之語所見頗多精確所記葉適作徐道暉墓志王木叔詩序劉潛夫詩卷跋皆有不取晚唐之說蓋其暮年自悔之論獨詳録之其識髙于當時諸人逺矣舊本八卷此本四卷姚士粦所合併也乾隆四十六年十月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:d4a3711810fd76333515fc4075bff67a2f7a9b7a7e4131099761a2671c7048c9
+metadata:
+  title: 荆溪林下偶談
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:45:37.848832'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4i0039/KR4i0039_000.txt
+hash: sha256:881cd30416b20ad6ae2f85ae499c33a6d653bf70d2b09e9c864eef4460ba884a
